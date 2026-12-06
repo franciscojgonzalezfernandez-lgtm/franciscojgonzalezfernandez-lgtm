@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="420" viewBox="0 0 840 420" role="img" aria-labelledby="ht hd">
+<title id="ht">One engineer, four hats</title>
+<desc id="hd">Full-stack engineer: Front to back: React, Next.js, Java, Node. Micro-frontends for 6+ business areas; Lead platform on GCP · BigQuery · Pub/Sub; Postgres job queue instead of Kafka/Redis. Tech lead &amp; architect: Seven years on movistar.es at Telefónica. AEM migration, vendor choice to rollout; 6 engineers mentored, code reviews; Web performance up more than 80%. Product owner: Business and code: MBA + PSM I. Backlog and roadmap for 6+ business areas; Workshops with 40+ business users; 50+ people building pages without IT. AI-native builder: How I ship today, with Claude Code. Specs, small PRs, tests, human approval; LLM APIs, RAG and evals as a CI gate; Sentry errors open fix PRs for approval</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.ti{font-size:20px;font-weight:700;fill:#f0f6fc}
+.in{font-size:14px;fill:#8d96a0}
+.it{font-size:15px;fill:#e6edf3}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.h0{animation:rise .5s 0.15s both}
+.h1{animation:rise .5s 0.3s both}
+.h2{animation:rise .5s 0.45s both}
+.h3{animation:rise .5s 0.6s both}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g transform="translate(0 0)"><g class="h0">
+<rect x=".5" y=".5" width="411" height="201" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="22" y="22" width="40" height="40" rx="11" fill="#8fd3ff" fill-opacity=".14"/>
+<g transform="translate(22 22)"><path d="M15 13l-6 7 6 7M25 13l6 7-6 7M22 11l-4 18" fill="none" stroke="#8fd3ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="76" y="40" class="ti">Full-stack engineer</text>
+<text x="76" y="60" class="in">Front to back: React, Next.js, Java, Node</text>
+<path d="M22 92h368" stroke="#30363d"/>
+<circle cx="28" cy="121" r="3" fill="#8fd3ff"/><text x="40" y="126" class="it">Micro-frontends for 6+ business areas</text><circle cx="28" cy="147" r="3" fill="#8fd3ff"/><text x="40" y="152" class="it">Lead platform on GCP · BigQuery · Pub/Sub</text><circle cx="28" cy="173" r="3" fill="#8fd3ff"/><text x="40" y="178" class="it">Postgres job queue instead of Kafka/Redis</text></g></g>
+<g transform="translate(428 0)"><g class="h1">
+<rect x=".5" y=".5" width="411" height="201" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="22" y="22" width="40" height="40" rx="11" fill="#ffd23f" fill-opacity=".14"/>
+<g transform="translate(22 22)"><g fill="#ffd23f"><circle cx="20" cy="13" r="4.5"/><circle cx="11" cy="17" r="3.5" opacity=".7"/><circle cx="29" cy="17" r="3.5" opacity=".7"/><path d="M12 30a8 8 0 0 1 16 0z"/><path d="M4 30a7 6 0 0 1 11-5 10 10 0 0 0-3 5zM36 30a7 6 0 0 0-11-5 10 10 0 0 1 3 5z" opacity=".7"/></g></g>
+<text x="76" y="40" class="ti">Tech lead &amp; architect</text>
+<text x="76" y="60" class="in">Seven years on movistar.es at Telefónica</text>
+<path d="M22 92h368" stroke="#30363d"/>
+<circle cx="28" cy="121" r="3" fill="#ffd23f"/><text x="40" y="126" class="it">AEM migration, vendor choice to rollout</text><circle cx="28" cy="147" r="3" fill="#ffd23f"/><text x="40" y="152" class="it">6 engineers mentored, code reviews</text><circle cx="28" cy="173" r="3" fill="#ffd23f"/><text x="40" y="178" class="it">Web performance up more than 80%</text></g></g>
+<g transform="translate(0 218)"><g class="h2">
+<rect x=".5" y=".5" width="411" height="201" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="22" y="22" width="40" height="40" rx="11" fill="#ff5c8a" fill-opacity=".14"/>
+<g transform="translate(22 22)"><g fill="none" stroke="#ff5c8a" stroke-width="2.4"><circle cx="20" cy="20" r="11"/><circle cx="20" cy="20" r="5.5"/></g><circle cx="20" cy="20" r="2" fill="#ff5c8a"/></g>
+<text x="76" y="40" class="ti">Product owner</text>
+<text x="76" y="60" class="in">Business and code: MBA + PSM I</text>
+<path d="M22 92h368" stroke="#30363d"/>
+<circle cx="28" cy="121" r="3" fill="#ff5c8a"/><text x="40" y="126" class="it">Backlog and roadmap for 6+ business areas</text><circle cx="28" cy="147" r="3" fill="#ff5c8a"/><text x="40" y="152" class="it">Workshops with 40+ business users</text><circle cx="28" cy="173" r="3" fill="#ff5c8a"/><text x="40" y="178" class="it">50+ people building pages without IT</text></g></g>
+<g transform="translate(428 218)"><g class="h3">
+<rect x=".5" y=".5" width="411" height="201" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="22" y="22" width="40" height="40" rx="11" fill="#d97757" fill-opacity=".14"/>
+<g transform="translate(22 22)"><path d="M20 7c1.2 7 5.8 11.8 13 13-7.2 1.2-11.8 6-13 13-1.2-7-5.8-11.8-13-13 7.2-1.2 11.8-6 13-13z" fill="#d97757"/></g>
+<text x="76" y="40" class="ti">AI-native builder</text>
+<text x="76" y="60" class="in">How I ship today, with Claude Code</text>
+<path d="M22 92h368" stroke="#30363d"/>
+<circle cx="28" cy="121" r="3" fill="#d97757"/><text x="40" y="126" class="it">Specs, small PRs, tests, human approval</text><circle cx="28" cy="147" r="3" fill="#d97757"/><text x="40" y="152" class="it">LLM APIs, RAG and evals as a CI gate</text><circle cx="28" cy="173" r="3" fill="#d97757"/><text x="40" y="178" class="it">Sentry errors open fix PRs for approval</text></g></g>
+</svg>
